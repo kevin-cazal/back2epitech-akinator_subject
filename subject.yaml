@@ -1,15 +1,17 @@
 # Subject manifest — convention 2.0 (docs/CONTENT_CONVENTION.md §3.2).
-# Port of kevin-cazal/back2epitech (PLAN.md §28). The participant documents are
-# a rewrite of that repo's `sujet.md`, plus the dataset chapter transposed from
-# the parts of `guide.md` that are already addressed to the participant (§28.2).
+# The last subject of the back2epitech workshop (PLAN.md §28), and the only one
+# with a participant document upstream: this is kevin-cazal/back2epitech's
+# `sujet.md`, near verbatim, cut into three parts at the two synchronisation
+# points its guide.md already names.
+#
 # `guide.md`, `main.py`, `etapes/` and `verification.py` stay upstream: they are
 # the instructor's trame and the answers, and neither is workshop content.
 schema_version: "2.0"
 
 project:
-  name: "Back to Epitech"
-  slug: "back2epitech"
-  summary: "Construis l'outil qui te proposera ton metier de 2033, a partir de ton propre jeu de donnees."
+  name: "Mini-Akinator"
+  slug: "akinator"
+  summary: "Dix étapes, une trentaine de lignes, et un moteur de recommandation qui tourne sur tes données."
   entrypoint: "intro.md"
 
 # No `runtime:` block yet. P1 ships the instructions alone and the participant
@@ -18,15 +20,12 @@ project:
 # is P2, and nothing in these documents changes when it lands (PLAN.md §28.5).
 
 platform:
-  # This subject is a room with an instructor, a whiteboard and a discussion
-  # about what an LLM just answered. It gets no self-serve twin (§28.4).
   mode_default: instructor_led
   validation_default: checkpoint
   points_default: 25
 
 documents:
   - intro.md
-  - dataset.md
   - calcul.md
   - classement.md
   - questionnaire.md

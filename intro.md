@@ -1,23 +1,29 @@
-# Back to Epitech
+# Mini-Akinator
 
-Aujourd'hui tu vas construire un petit programme qui te pose des questions et qui te propose, à
-la fin, les 5 métiers qui te ressemblent le plus.
+Tu as tes deux fichiers, `metiers.csv` et `questions.csv`, et ils ont été validés. Tu vas
+maintenant écrire le programme qui les lit et qui, à la fin, te propose les 5 métiers qui te
+ressemblent le plus.
 
-Personne ne va te donner les données : c'est toi qui vas les fabriquer, avec une IA, et c'est toi
-qui vas vérifier qu'elles tiennent la route. Le programme qui les lit fait une trentaine de
-lignes.
+Une trentaine de lignes, en dix étapes.
 
-## Le déroulé de la journée
+## Le plan
 
-| Moment | Ce que tu fais |
-| :--- | :--- |
-| Présentations | on fait connaissance, en petits groupes |
-| Ton dataset | tu génères une liste de métiers, des tags, des questions, et deux fichiers CSV |
-| Au tableau | on trouve ensemble comment un programme peut relier un élève à un métier |
-| Le programme | dix étapes, de la lecture des fichiers jusqu'au classement final |
-| Debrief | on lance tout, et on en parle |
+| Étape | Ce que tu obtiens à la fin |
+| :-: | :--- |
+| 1 | tes métiers stockés dans une liste |
+| 2 | tes questions stockées dans une liste |
+| 3 | des réponses provisoires |
+| 4 | l'écart entre toi et **un** métier |
+| 5 | l'écart entre toi et **tous** les métiers |
+| 6 | le classement des 5 meilleurs |
+| 7 | tes questions affichées à l'écran |
+| 8 | le programme qui attend ta réponse |
+| 9 | le programme qui refuse les réponses invalides |
+| 10 | **ton** classement, avec **tes** vraies réponses |
 
-Les parties de cette page suivent ce déroulé.
+Aux étapes 3 à 6 tu utilises des réponses provisoires : ton classement fonctionnera **avant** que
+tu aies écrit la moindre question. C'est fait exprès, ça te permet de tester ton calcul sans
+répondre à dix questions à chaque lancement.
 
 ## Comment travailler
 
@@ -40,7 +46,7 @@ Il te faut de quoi exécuter du Python 3.
 - Sinon, un éditeur en ligne fait très bien l'affaire : [trinket.io](https://trinket.io) ou
   [jupyter.org/try](https://jupyter.org/try).
 
-Tu auras besoin d'y mettre tes deux fichiers CSV à côté de ton programme.
+Tes deux fichiers CSV doivent être au même endroit que ton programme.
 
 ## Les outils, quand tu bloques
 

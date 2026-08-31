@@ -1,8 +1,10 @@
-# Back to Epitech
+# Mini-Akinator
 
-Construis l'outil qui te proposera ton métier de 2033, à partir de ton propre jeu de données.
+Dix étapes, une trentaine de lignes, et un moteur de recommandation qui tourne sur tes données.
 
 Contenu d'atelier au format **convention 2.0**, prêt à être importé dans une instance CTFd par la plateforme [CTFd_coding_platform](https://github.com/kevin-cazal/CTFd_coding_platform).
+
+C'est le **troisième et dernier sujet** de l'atelier Back to Epitech, composé par [back2epitech_subjects](https://github.com/kevin-cazal/back2epitech_subjects). Il vient après [back2epitech-icebreaking_subject](https://github.com/kevin-cazal/back2epitech-icebreaking_subject) et [back2epitech-dataset_subject](https://github.com/kevin-cazal/back2epitech-dataset_subject), et il a besoin des deux fichiers CSV que le sujet précédent fait produire.
 
 Ce dépôt est le portage participant de [back2epitech](https://github.com/kevin-cazal/back2epitech), qui reste la référence pour les encadrants : la trame de la journée, les corrections des dix étapes et le script de vérification des CSV vivent là-bas et ne sont pas repris ici.
 
@@ -12,7 +14,6 @@ Ce dépôt est le portage participant de [back2epitech](https://github.com/kevin
 |---|---|
 | `subject.yaml` | la fiche d'identité du sujet : nom, ordre de lecture, défauts |
 | `intro.md` | document de l'atelier (page d'entrée) |
-| `dataset.md` | générer les métiers, les tags, les questions et les deux CSV |
 | `calcul.md` | étapes 1 à 4 : lire les fichiers, et l'écart avec un métier |
 | `classement.md` | étapes 5 et 6 : tous les métiers, puis le top 5 |
 | `questionnaire.md` | étapes 7 à 10 : poser les questions pour de vrai |
@@ -24,16 +25,15 @@ Le texte est du Markdown normal, lisible tel quel sur GitHub. Tout ce dont la pl
 
 - **Mode** : `instructor_led`. Cet atelier est une salle, un tableau blanc et une discussion sur ce qu'une IA vient de répondre. Il n'a pas de version en autonomie.
 - **Validation** : `checkpoint`, un code lu par l'encadrant.
-- **Points par étape** : `25` par défaut, `50` sur les trois étapes charnières.
+- **Points par étape** : `25` par défaut, `50` sur les trois étapes charnières (4, 6 et 10).
 - **Runtime** : aucun pour l'instant. Les participants exécutent leur Python là où la trame les envoie déjà : leur propre installation, [trinket.io](https://trinket.io) ou [jupyter.org/try](https://jupyter.org/try).
 
-## La forme de l'atelier
+## La forme de ce sujet
 
-Dix-huit étapes, six parties. Les deux coupures au milieu du code ne sont pas décoratives : ce sont les deux points de synchronisation de la trame encadrant, après l'étape 4 et après l'étape 6.
+Quatorze étapes, quatre parties. Les deux coupures au milieu du code ne sont pas décoratives : ce sont les deux points de synchronisation de la trame encadrant, après l'étape 4 et après l'étape 6.
 
 | Partie | Étapes | Ce qu'on y fait |
 |---|---|---|
-| Ton dataset | 4 | métiers, tags, questions, les deux CSV |
 | Le calcul | 4 | lire les fichiers, l'écart avec un métier |
 | Le classement | 2 | tous les métiers, le top 5 |
 | Le questionnaire | 4 | afficher, demander, valider, garder |
