@@ -26,7 +26,9 @@ Le texte est du Markdown normal, lisible tel quel sur GitHub. Tout ce dont la pl
 - **Mode** : `instructor_led`. Cet atelier est une salle, un tableau blanc et une discussion sur ce qu'une IA vient de répondre. Il n'a pas de version en autonomie.
 - **Validation** : `checkpoint`, un code lu par l'encadrant.
 - **Points par étape** : `25` par défaut, `50` sur les trois étapes charnières (4, 6 et 10).
-- **Runtime** : aucun pour l'instant. Les participants exécutent leur Python là où la trame les envoie déjà : leur propre installation, [trinket.io](https://trinket.io) ou [jupyter.org/try](https://jupyter.org/try).
+- **Runtime** : aucun pour l'instant. Les participants exécutent leur Python sur leur propre installation ou dans [jupyter.org/try](https://jupyter.org/try). Un JupyterLite auto-hébergé est prévu (PLAN.md §28.5).
+
+> **Pas trinket.io**, que la trame amont recommande : son Python gratuit est [Skulpt](https://github.com/trinketapp/skulpt-docs/blob/master/README.md), une réimplémentation en JavaScript dont la bibliothèque standard ne contient pas `csv`. L'étape 1 de ce sujet ne s'y exécute pas.
 
 ## La forme de ce sujet
 

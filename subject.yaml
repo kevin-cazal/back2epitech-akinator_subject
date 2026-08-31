@@ -15,9 +15,13 @@ project:
   entrypoint: "intro.md"
 
 # No `runtime:` block yet. P1 ships the instructions alone and the participant
-# runs Python where the guide already sends them (leur installation, trinket.io,
-# jupyter.org/try). `pylab` — Pyodide, un editeur, une console, les deux CSV —
-# is P2, and nothing in these documents changes when it lands (PLAN.md §28.5).
+# runs Python on their own installation, or in jupyter.org/try. NOT trinket.io,
+# which upstream's guide recommends: its free Python is Skulpt and has no `csv`
+# module, so etape 1 does not run there (PLAN.md §28.5a).
+#
+# `pylab`, a self-hosted JupyterLite with the Pyodide kernel, is P2. It changes
+# three sentences here — a notebook cell instead of a `main.py` file — and
+# nothing else (PLAN.md §28.5, §28.5d).
 
 platform:
   mode_default: instructor_led

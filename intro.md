@@ -40,13 +40,18 @@ noms seront différents, c'est normal.
 
 ## Où écrire ton code
 
-Il te faut de quoi exécuter du Python 3.
+Il te faut de quoi exécuter du **vrai Python 3**, capable d'ouvrir tes fichiers.
 
 - Si Python est déjà installé sur ton ordinateur, utilise-le.
-- Sinon, un éditeur en ligne fait très bien l'affaire : [trinket.io](https://trinket.io) ou
-  [jupyter.org/try](https://jupyter.org/try).
+- Sinon, un notebook en ligne fait très bien l'affaire : [jupyter.org/try](https://jupyter.org/try),
+  ou celui que ton encadrant t'indique.
 
 Tes deux fichiers CSV doivent être au même endroit que ton programme.
+
+Attention : certains éditeurs Python en ligne n'exécutent pas le vrai Python, mais une imitation
+écrite en JavaScript. Ils savent faire des boucles et des `print`, mais il leur manque des
+morceaux de la bibliothèque standard, dont `csv`. Ton programme s'arrêterait dès la première
+ligne. Si `import csv` refuse de fonctionner, change d'outil.
 
 ## Les outils, quand tu bloques
 
